@@ -4,7 +4,7 @@
 ![rank](https://make.fun/badge/best-curling-game-20261228-2125/surebe/faultline-ice-curling/rank.svg)
 ![reward](https://make.fun/badge/best-curling-game-20261228-2125/surebe/faultline-ice-curling/reward.svg)
 
-A complete curling game for [make.fun](https://make.fun/c/best-curling-game-20261228-2125),
+A complete curling game for [make.fun](https://make.fun/bounty/best-curling-game-20261228-2125),
 played offline in desktop Chrome with keyboard + mouse. No libraries, no network.
 
 **The mechanic:** hard takeouts fracture the sheet. The fault lines stay on the
